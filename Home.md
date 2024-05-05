@@ -1,8 +1,16 @@
 Welcome to the ddd-golang-project wiki!
 
+Wiki under construction!
+
 # Introduction
 
-## Software Design & Software Architecture
+## Software Architecture
+
+Event-Driven Architecture.
+
+## Software Design
+
+DDD, REST API.
 
 # Getting started
 
