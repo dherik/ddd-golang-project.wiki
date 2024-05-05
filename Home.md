@@ -1,5 +1,9 @@
 Welcome to the ddd-golang-project wiki!
 
-## Getting Started
+## Getting started
 
 ## Testing
+
+## Deployment
+
+## FAQ
