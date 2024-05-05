@@ -10,6 +10,12 @@ Welcome to the ddd-golang-project wiki!
 
 # Testing
 
+## Integration test
+
+## Load test
+
+## API client collection
+
 # Deployment
 
 # FAQ
